@@ -1,0 +1,11 @@
+ID,Arrival,Priority,Processing Time,Deadline,Resource,Profit,Destination
+ORD-1,0,3,4,10,3,25,Tehran
+ORD-2,2,5,2,6,2,18,Mashhad
+ORD-3,1,5,3,6,4,30,Isfahan
+ORD-4,3,2,5,14,5,35,Shiraz
+ORD-5,0,4,2,7,1,12,Tabriz
+ORD-6,4,3,3,12,3,22,Kermanshah
+ORD-7,2,5,4,9,4,28,Tehran
+ORD-8,5,1,2,8,2,10,Karaj
+ORD-9,1,4,3,7,2,20,Shiraz
+ORD-10,6,3,1,5,1,9,Mashhad
